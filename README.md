@@ -17,7 +17,7 @@ This Python script retrieves the saved Wi-Fi password of a specified network and
 ## Installation
 1. Clone this repository:
    ```sh
-   git clone https://github.com/Amirprx3/WIPASS.git
+   git clone https://github.com/S1L3NT3XPL01T/WIPASS.git
    cd WIPASS
    ```
 2. Install required dependencies:
@@ -43,9 +43,9 @@ This Python script retrieves the saved Wi-Fi password of a specified network and
 This script is intended for educational and security research purposes only. Unauthorized use of this script is strictly prohibited. Use at your own risk.
 
 ## Author
-**Amirprx3**
+**S1L3NT3XPL01T**
 
-[GitHub Profile](https://github.com/Amirprx3)
+[GitHub Profile](https://github.com/S1L3NT3XPL01T)
 
 
 <!-- persian -->
@@ -68,7 +68,7 @@ This script is intended for educational and security research purposes only. Una
 ## نصب
 1. کلون کردن این مخزن:
    ```sh
-   git clone https://github.com/Amirprx3/WIPASS.git
+   git clone https://github.com/S1L3NT3XPL01T/WIPASS.git
    cd WIPASS
    ```
 2. نصب وابستگی‌های مورد نیاز:
@@ -94,6 +94,6 @@ This script is intended for educational and security research purposes only. Una
 این اسکریپت فقط برای اهداف آموزشی و تحقیقاتی در حوزه امنیت ارائه شده است. استفاده غیرمجاز از این اسکریپت اکیداً ممنوع است. استفاده از آن به عهده خودتان است.
 
 ## نویسنده
-**Amirprx3**
+**S1L3NT3XPL01T**
 
-[پروفایل گیت‌هاب](https://github.com/Amirprx3)
+[پروفایل گیت‌هاب](https://github.com/S1L3NT3XPL01T)
