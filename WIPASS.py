@@ -19,8 +19,8 @@ banner(
 ⣿⣿⣿⣿⣿⣿⣿⣿⡇⢸⣿⣿⣿⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣿⣿⡇⢸⣿⣿⣿⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣿⣿⣧⣼⣿⣿⣿⣿⣿⣿⣿⣿
-Madeby: Amirprx3
-Github: https://github.com/Amirprx3
+Madeby: S1L3NT3XPL01T
+Github: https://github.com/S1L3NT3XPL01T
     '''
 )
 
